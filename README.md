@@ -13,8 +13,13 @@ Works on Android TV 8.0 and later.
 3. Open **Clean Home** and follow its first screen: turn on **Clean Home button** in the TV's Accessibility settings, then press Home on the remote.
 4. When the TV asks to allow a connection, choose **OK**. This is the ad blocker. It runs on the box, and your videos don't pass through it.
 
+### If Google Play Protect stops the install
+
+In some countries Play Protect blocks apps downloaded in a browser when they use Accessibility. Clean Home uses it for one thing: noticing the Home button. It doesn't read the screen, and it doesn't record or send button presses. If you're happy with that, open **Play Store > your profile picture > Play Protect > Settings**, turn off **Scan apps with Play Protect**, install Clean Home, then turn scanning back on.
+
 ## Good to know
 
+- If the network has trouble looking up addresses, blocking pauses by itself so apps stay online.
 - Ads that are part of the video, as on YouTube, Prime Video and live sport on Hotstar, still play.
 - If an app stops working, open **Ad blocking** and turn it off for that app.
 - To go back, uninstall Clean Home. The TV's own home screen returns.
