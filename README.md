@@ -1,0 +1,24 @@
+# Clean Home
+
+A clean home screen for Android TV boxes, with ad blocking for every app.
+
+## [Download the app](https://github.com/kishanss4/tv/releases/latest/download/tv.apk)
+
+Works on Android TV 8.0 and later.
+
+## Install
+
+1. Open this page in the TV's browser and choose **Download the app**.
+2. Open the downloaded file and choose **Install**. If the TV asks, allow your browser to install unknown apps.
+3. Open **Clean Home** and follow its first screen: turn on **Clean Home button** in the TV's Accessibility settings, then press Home on the remote.
+4. When the TV asks to allow a connection, choose **OK**. This is the ad blocker. It runs on the box, and your videos don't pass through it.
+
+## Good to know
+
+- Ads that are part of the video, as on YouTube, Prime Video and live sport on Hotstar, still play.
+- If an app stops working, open **Ad blocking** and turn it off for that app.
+- To go back, uninstall Clean Home. The TV's own home screen returns.
+
+## Credits
+
+Based on [CleanYourTV](https://github.com/Gathin23/cleanyourtv) by Gathin, under the [MIT License](LICENSE). The list of ad servers comes from [StevenBlack/hosts](https://github.com/StevenBlack/hosts) (MIT). The typeface is [Outfit](https://github.com/Outfitio/Outfit-Fonts) (SIL Open Font License).
